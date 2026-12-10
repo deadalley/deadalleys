@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "id": "NP9IF6VBBFU",
+      "title": "New Vinyls #december26",
+      "description": "#music #vinyl #vinylcollection #steelydan #systemofadown #billyjoel #alanparsonsproject #elo #electriclightorchestra #america",
+      "thumbnail": "https://i.ytimg.com/vi/NP9IF6VBBFU/hqdefault.jpg",
+      "publishedAt": "2026-12-09T22:20:18Z",
+      "publishedDate": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=NP9IF6VBBFU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NP9IF6VBBFU",
+      "channelTitle": "deadalley"
+    },
+    {
       "id": "B5tvrxOgxsc",
       "title": "Sunday Bike Tours, April 25th, 2026",
       "description": "Another long one. It was a beautiful day, so glad I got to enjoy it at the park. Enjoy!",
@@ -56,6 +67,6 @@
       "channelTitle": "deadalley"
     }
   ],
-  "lastUpdated": "2026-12-09T08:46:44.312Z",
-  "totalResults": 5
+  "lastUpdated": "2026-12-10T12:16:23.069Z",
+  "totalResults": 6
 }
